@@ -12,6 +12,7 @@ type, browser language, the date and time of your request and referral URL, cook
 example, the operating system type and application version number).
 
 **How we use information that we collect**
+
 We use the information that we collect from all of our applications to improve our applications and make it better for you. We may share aggregated,
 non-personally identifiable information publicly and with our partners, such as publishers, advertisers or connected apps. For example, we may share
 information publicly to show trends about the general use of our services. Our Privacy Policy may change from time to time. We will not reduce your
